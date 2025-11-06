@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Apprendre le langage HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Langage HTML</h1>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="algo.html">Algorithmique</a>
+        <a href="c.html">Langage C</a>
+        <a href="html.html" class="active">Langage HTML</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>🌐 Découvrir le langage HTML</h2>
+      <p>
+        Le <strong>HTML</strong> (HyperText Markup Language) est le langage de base pour créer les pages web.  
+        Il ne s’agit pas d’un langage de programmation, mais d’un <strong>langage de structure</strong> : il sert à organiser et afficher du contenu sur une page (texte, liens, tableaux, formulaires...).
+      </p>
+      <p>
+        En apprenant le HTML, tu comprendras comment fonctionnent les sites Internet et tu pourras créer tes propres pages simples et bien structurées.
+      </p>
+    </section>
+
+    <section class="content">
+      <h2>🔹 1. Structure d’une page HTML</h2>
+      <p>Toutes les pages HTML suivent la même structure de base :</p>
+      <pre class="code-block">
+&lt;!doctype html&gt;
+&lt;html lang="fr"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;Titre de la page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    Contenu de la page
+  &lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+      <ul>
+        <li><code>&lt;!doctype html&gt;</code> indique qu’il s’agit d’une page HTML5.</li>
+        <li><code>&lt;head&gt;</code> contient les informations techniques (titre, encodage, lien vers CSS...)</li>
+        <li><code>&lt;body&gt;</code> contient tout ce qui s’affiche sur la page (texte, liens, images...)</li>
+      </ul>
+
+      <h2>🔹 2. Les titres et les paragraphes</h2>
+      <p>Les titres structurent le texte, et les paragraphes contiennent le contenu écrit.</p>
+      <pre class="code-block">
+&lt;h1&gt;Mon premier site&lt;/h1&gt;
+&lt;p&gt;Bienvenue sur ma page web !&lt;/p&gt;
+&lt;h2&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;Le HTML est simple à comprendre et à utiliser.&lt;/p&gt;
+      </pre>
+      <p>➡️ <code>&lt;h1&gt;</code> à <code>&lt;h6&gt;</code> sont les titres (du plus grand au plus petit).  
+      <code>&lt;p&gt;</code> sert pour les paragraphes.</p>
+
+      <h2>🔹 3. Les liens hypertextes</h2>
+      <p>Les liens permettent de naviguer d’une page à une autre.</p>
+      <pre class="code-block">
+&lt;a href="https://www.google.com"&gt;Aller sur Google&lt;/a&gt;
+&lt;a href="index.html"&gt;Retour à la page d'accueil&lt;/a&gt;
+      </pre>
+      <p>
+        💡 L’attribut <code>href</code> indique l’adresse de la page vers laquelle on veut aller.
+      </p>
+
+      <h2>🔹 4. Les listes</h2>
+      <p>Il existe deux types de listes : numérotées (<code>ol</code>) et à puces (<code>ul</code>).</p>
+      <pre class="code-block">
+&lt;h3&gt;Langages que j'apprends&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Algorithmique&lt;/li&gt;
+  &lt;li&gt;Langage C&lt;/li&gt;
+  &lt;li&gt;HTML&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Étapes d'apprentissage&lt;/h3&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Comprendre la logique&lt;/li&gt;
+  &lt;li&gt;Écrire le code&lt;/li&gt;
+  &lt;li&gt;Tester le site&lt;/li&gt;
+&lt;/ol&gt;
+      </pre>
+
+      <h2>🔹 5. Les tableaux</h2>
+      <p>Les tableaux servent à organiser des données en lignes et colonnes.</p>
+      <pre class="code-block">
+&lt;table border="1"&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Nom&lt;/th&gt;
+    &lt;th&gt;Matière&lt;/th&gt;
+    &lt;th&gt;Note&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Meriem&lt;/td&gt;
+    &lt;td&gt;Informatique&lt;/td&gt;
+    &lt;td&gt;17&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+      </pre>
+      <p>
+        🧠 <code>&lt;tr&gt;</code> = ligne, <code>&lt;th&gt;</code> = cellule d’en-tête, <code>&lt;td&gt;</code> = cellule normale.
+      </p>
+
+      <h2>🔹 6. Les formulaires</h2>
+      <p>Les formulaires servent à demander des informations à l’utilisateur.</p>
+      <pre class="code-block">
+&lt;form&gt;
+  &lt;label&gt;Nom : &lt;/label&gt;
+  &lt;input type="text" name="nom"&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;label&gt;Mot de passe : &lt;/label&gt;
+  &lt;input type="password" name="mdp"&gt;&lt;br&gt;&lt;br&gt;
+
+  &lt;input type="submit" value="Envoyer"&gt;
+&lt;/form&gt;
+      </pre>
+      <p>
+        💬 Chaque champ de formulaire a un type (texte, mot de passe, bouton…).  
+        <code>&lt;label&gt;</code> indique à quoi sert le champ.
+      </p>
+
+      <h2>🔹 7. Les commentaires</h2>
+      <p>Les commentaires servent à expliquer le code sans qu’ils s’affichent sur la page.</p>
+      <pre class="code-block">
+&lt;!-- Ceci est un commentaire et ne s'affiche pas --&gt;
+      </pre>
+
+      <h2>🔹 8. Lier le CSS pour styliser la page</h2>
+      <p>Le CSS permet de donner des couleurs et une belle mise en page au site.  
+      Pour relier ton fichier CSS, ajoute cette ligne dans la partie <code>&lt;head&gt;</code> :</p>
+      <pre class="code-block">
+&lt;link rel="stylesheet" href="style.css"&gt;
+      </pre>
+      <p>Exemple :</p>
+      <pre class="code-block">
+&lt;style&gt;
+body {
+  background-color: #f9fafc;
+  color: #25304a;
+  font-family: Arial, sans-serif;
+}
+&lt;/style&gt;
+      </pre>
+
+      <h2>🔹 9. Exemple de petite page complète</h2>
+      <pre class="code-block">
+&lt;!doctype html&gt;
+&lt;html lang="fr"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;Ma première page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Bonjour tout le monde !&lt;/h1&gt;
+    &lt;p&gt;Ceci est ma première page HTML.&lt;/p&gt;
+    &lt;a href="https://openclassrooms.com"&gt;Découvrir d'autres cours&lt;/a&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+
+      <h2>🔹 10. Bonnes pratiques</h2>
+      <ul>
+        <li>Bien indenter le code pour qu’il soit lisible.</li>
+        <li>Fermer toutes les balises ouvertes.</li>
+        <li>Utiliser des noms simples pour les fichiers (ex. <code>index.html</code>).</li>
+        <li>Tester souvent la page dans un navigateur.</li>
+      </ul>
+    </section>
+
+    <section class="choice-box">
+      <h3>🚀 Et maintenant ?</h3>
+      <p>
+        Tu connais les bases du HTML !  
+        Essaie maintenant de créer ta propre page : une présentation, un petit CV ou une page d’accueil personnelle.
+      </p>
+      <a class="btn-ghost" href="index.html">Retour à l’accueil</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Réalisé par TIGHLIT Meriem — Initiation au langage HTML | </p>
+    </div>
+  </footer>
+</body>
+</html>

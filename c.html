@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Apprendre le Langage C</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Langage C</h1>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="algo.html">Algorithmique</a>
+        <a href="c.html" class="active">Langage C</a>
+        <a href="html.html">Langage HTML</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>💻 Découvrir le langage C</h2>
+      <p>Le langage <strong>C</strong> est l’un des plus utilisés et les plus importants en informatique. Il permet de comprendre la structure interne d’un programme et la manière dont un ordinateur exécute les instructions.  
+      Apprendre le C t’aidera à devenir plus rigoureuse, logique et à bien comprendre ce qu’est un programme.</p>
+    </section>
+
+    <section class="content">
+      <h2>🔹 1. Structure de base d’un programme C</h2>
+      <p>Tout programme en C suit une structure générale :</p>
+      <pre class="code-block">
+#include &lt;stdio.h&gt;   // Bibliothèque standard d’entrée/sortie
+
+int main() {
+    // Instructions à exécuter
+    return 0;  // Fin du programme
+}
+      </pre>
+      <p>🟢 <code>#include &lt;stdio.h&gt;</code> permet d’utiliser des fonctions comme <code>printf()</code> et <code>scanf()</code>.</p>
+      <p>🟢 <code>int main()</code> est le point d’entrée du programme.</p>
+      <p>🟢 <code>return 0;</code> indique que le programme s’est bien terminé.</p>
+
+      <h2>🔹 2. Les variables et les types</h2>
+      <p>Une variable sert à stocker une donnée.  
+      On doit toujours la <strong>déclarer</strong> avant de l’utiliser :</p>
+      <pre class="code-block">
+int age;
+float note;
+char lettre;
+      </pre>
+      <ul>
+        <li><code>int</code> → pour les entiers (ex : 10)</li>
+        <li><code>float</code> → pour les nombres décimaux (ex : 12.5)</li>
+        <li><code>char</code> → pour les caractères (ex : 'A')</li>
+      </ul>
+      <p>Exemple complet :</p>
+      <pre class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int age = 19;
+    float note = 15.75;
+    char initiale = 'M';
+
+    printf("Age : %d\n", age);
+    printf("Note : %.2f\n", note);
+    printf("Initiale : %c\n", initiale);
+
+    return 0;
+}
+      </pre>
+
+      <h2>🔹 3. Lire des données au clavier</h2>
+      <p>Pour que l’utilisateur entre une valeur, on utilise <code>scanf()</code>.</p>
+      <pre class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int age;
+    printf("Entre ton âge : ");
+    scanf("%d", &age);
+    printf("Tu as %d ans.\n", age);
+    return 0;
+}
+      </pre>
+      <p>⚠️ Il faut mettre le symbole <code>&amp;</code> devant le nom de la variable dans <code>scanf()</code>.</p>
+
+      <h2>🔹 4. Les conditions</h2>
+      <p>Les conditions permettent de prendre des décisions selon une situation :</p>
+      <pre class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int note;
+    printf("Entre ta note : ");
+    scanf("%d", &note);
+
+    if (note >= 10) {
+        printf("Bravo, tu es admis !\n");
+    } else {
+        printf("Dommage, tu es ajourné.\n");
+    }
+
+    return 0;
+}
+      </pre>
+
+      <h2>🔹 5. Les boucles</h2>
+      <p>Les boucles permettent de répéter un bloc d’instructions plusieurs fois.</p>
+
+      <h3>➡️ Boucle <code>for</code></h3>
+      <pre class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    for (int i = 1; i <= 5; i++) {
+        printf("Ceci est la ligne %d\n", i);
+    }
+    return 0;
+}
+      </pre>
+
+      <h3>➡️ Boucle <code>while</code></h3>
+      <pre class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int compteur = 1;
+    while (compteur <= 3) {
+        printf("Tour numéro %d\n", compteur);
+        compteur++;
+    }
+    return 0;
+}
+      </pre>
+
+      <h2>🔹 6. Les tableaux</h2>
+      <p>Un tableau permet de stocker plusieurs valeurs du même type :</p>
+      <pre class="code-block">
+#include &lt;stdio.h&gt;
+
+int main() {
+    int notes[5];
+    int i;
+
+    // Lecture des notes
+    for (i = 0; i < 5; i++) {
+        printf("Note %d : ", i + 1);
+        scanf("%d", &notes[i]);
+    }
+
+    // Affichage
+    printf("\nLes notes sont :\n");
+    for (i = 0; i < 5; i++) {
+        printf("%d ", notes[i]);
+    }
+
+    return 0;
+}
+      </pre>
+
+      <h2>🔹 7. Les fonctions</h2>
+      <p>Les fonctions servent à organiser le code en plusieurs parties réutilisables :</p>
+      <pre class="code-block">
+#include &lt;stdio.h&gt;
+
+void direBonjour() {
+    printf("Bonjour et bienvenue !\n");
+}
+
+int main() {
+    direBonjour();  // Appel de la fonction
+    return 0;
+}
+      </pre>
+
+      <h2>🔹 8. Les erreurs fréquentes à éviter</h2>
+      <ul>
+        <li>Oublier le <code>;</code> à la fin d’une instruction.</li>
+        <li>Ne pas mettre <code>&amp;</code> dans <code>scanf()</code>.</li>
+        <li>Confondre <code>=</code> (affectation) et <code>==</code> (comparaison).</li>
+        <li>Ne pas déclarer une variable avant de l’utiliser.</li>
+      </ul>
+
+      <h2>🔹 9. Bonnes pratiques</h2>
+      <ul>
+        <li>🧠 Bien nommer ses variables (ex : <code>age</code>, <code>note</code>).</li>
+        <li>🗂️ Indenter le code pour le rendre lisible.</li>
+        <li>💬 Commenter avec <code>//</code> pour expliquer le code.</li>
+        <li>📘 Tester souvent ton programme pour comprendre les erreurs.</li>
+      </ul>
+    </section>
+
+    <section class="choice-box">
+      <h3>🚀 Et maintenant ?</h3>
+      <p>Tu maîtrises les bases du C ! Tu peux maintenant t’amuser à créer des petits programmes : calculatrice, moyenne d’étudiants, jeux simples...</p>
+      <a class="btn" href="html.html">Passer au HTML</a>
+      <a class="btn-ghost" href="index.html">Retour à l’accueil</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Réalisé par TIGHLIT  Meriem — Initiation au Langage C</p>
+    </div>
+  </footer>
+</body>
+</html>

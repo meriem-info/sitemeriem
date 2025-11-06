@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Apprendre l’Algorithmique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">L’Algorithmique</h1>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="algo.html" class="active">Algorithmique</a>
+        <a href="c.html">Langage C</a>
+        <a href="html.html">Langage HTML</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>💡 Comprendre la logique avant de programmer</h2>
+      <p>L’algorithmique, c’est l’art de décrire **comment résoudre un problème étape par étape**, avant même d’écrire du code. C’est comme une recette de cuisine : on donne des instructions claires et ordonnées que l’ordinateur pourra suivre plus tard dans un langage précis (C, Python, etc.).</p>
+    </section>
+
+    <section class="content">
+      <h2>🔹 1. Qu’est-ce qu’un algorithme ?</h2>
+      <p>Un <strong>algorithme</strong> est une suite d’instructions permettant d’obtenir un résultat à partir de données d’entrée.  
+      Exemple : pour calculer la somme de deux nombres, on peut écrire :</p>
+      <pre>
+Début
+  Lire A, B
+  S ← A + B
+  Afficher S
+Fin
+      </pre>
+
+      <h2>🔹 2. Les variables</h2>
+      <p>Une <strong>variable</strong> sert à stocker une donnée temporaire pendant l’exécution du programme.  
+      On la déclare avant de l’utiliser :</p>
+      <pre>
+Début
+  Déclarer entier A, B, Somme
+  Lire A, B
+  Somme ← A + B
+  Afficher Somme
+Fin
+      </pre>
+      <p>👉 Ici, <code>A</code> et <code>B</code> sont des entiers. Les variables peuvent aussi être réelles, caractères, booléennes, etc.</p>
+
+      <h2>🔹 3. Les conditions</h2>
+      <p>Les <strong>conditions</strong> permettent de faire des choix selon une situation.  
+      Exemple :</p>
+      <pre>
+Si (note ≥ 10) alors
+  Afficher "Admis"
+Sinon
+  Afficher "Ajourné"
+FinSi
+      </pre>
+      <p>👉 Les conditions utilisent souvent des opérateurs comme : <code>=, ≠, &lt;, &gt;, ≤, ≥</code>.</p>
+
+      <h2>🔹 4. Les boucles</h2>
+      <p>Les <strong>boucles</strong> permettent de répéter un ensemble d’instructions plusieurs fois.</p>
+      <ul>
+        <li><strong>Pour</strong> : quand on connaît le nombre de répétitions.</li>
+        <li><strong>Tant que</strong> : quand on répète tant qu’une condition est vraie.</li>
+      </ul>
+      <pre>
+Pour i de 1 à 5 faire
+  Afficher i
+FinPour
+      </pre>
+      <pre>
+Tant que (x &lt; 10) faire
+  x ← x + 1
+FinTantQue
+      </pre>
+
+      <h2>🔹 5. Les listes (ou tableaux)</h2>
+      <p>Une <strong>liste</strong> (ou tableau) permet de stocker plusieurs valeurs du même type dans une seule variable.</p>
+      <pre>
+Déclarer Tableau[5] en entier
+Pour i de 1 à 5 faire
+  Lire Tableau[i]
+FinPour
+      </pre>
+      <p>👉 On peut ensuite parcourir le tableau, calculer une somme, une moyenne, etc.</p>
+
+      <h2>🔹 6. Les sous-algorithmes</h2>
+      <p>Les <strong>sous-algorithmes</strong> (ou procédures / fonctions) permettent de découper un grand programme en petites parties.</p>
+      <pre>
+Procédure AfficherMessage()
+  Afficher "Bienvenue dans l’algorithmique"
+FinProcédure
+
+Début
+  Appeler AfficherMessage()
+Fin
+      </pre>
+
+      <h2>🔹 7. Conseils pour bien débuter</h2>
+      <ul>
+        <li>💭 Toujours analyser le problème avant d’écrire un algorithme.</li>
+        <li>✍️ Écrire clairement les étapes, sans se précipiter vers le code.</li>
+        <li>🧩 Penser en termes de logique, de conditions et de répétitions.</li>
+        <li>🌿 Pratiquer souvent avec des petits exercices.</li>
+      </ul>
+    </section>
+
+    <section class="choice-box">
+      <h3>🚀 Et maintenant ?</h3>
+      <p>Tu peux passer à la pratique en choisissant ton premier langage :</p>
+      <a class="btn" href="c.html">Apprendre le Langage C</a>
+      <a class="btn-ghost" href="html.html">Découvrir le HTML</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Réalisé par TIGHLIT Meriem — Initiation à l’algorithmique | </p>
+    </div>
+  </footer>
+</body>
+</html>
